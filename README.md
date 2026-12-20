@@ -47,8 +47,7 @@ Biz-Intel-Project/
 ├── README.md
 ├── requirements.txt
 ├── main.py                                         #---------------- Starting Point ----------------#
-├── dashboard.py                                    # optional Streamlit dashboard (reads MongoDB)
-├── .gitignore
+├── dashboard.py                                    # Dashboard
 │
 ├── p_1_Configs/                                    #---------------- Phase 1: Setup ----------------#
 │   ├── config_paths_and_params.py                  # paths, seed, MongoDB URI, sample sizes, Colab guides

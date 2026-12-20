@@ -12,7 +12,7 @@ env/
 results/
 data/
 logs/
-_backup_before_fixes
+_backup_before_fixes/
 
 # PyCharm
 .idea/

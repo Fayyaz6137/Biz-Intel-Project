@@ -65,10 +65,12 @@ Biz-Intel-Project/
 │   │   ├── p_2_1_profile_duckdb.py                 # out-of-core profile of the full CSV
 │   │   ├── p_2_2_ingestion_mongo.py                # 150k Bernoulli sample -> MongoDB + indexes
 │   │   └── p_2_3eda.py                             # EDA with aggregation pipelines
+│   │
 │   ├── p_3_Pre_Preocessing/                        #---------------- Phase 3: Audit & Splits ----------------#
 │   │   ├── p_3_PRE_PROCESSING_MAIN.py
 │   │   ├── p_3_1_pre_preocessing.py                # null content, duplicates, leakage, overlap
 │   │   └── p_3_2_labelled_set_splits.py            # 20k labelled set, company-grouped splits
+│   │
 │   ├── p_4_Models_Training/                        #---------------- Phase 4: Classification ----------------#
 │   │   ├── p_4_MODELS_TRAINING_MAIN.py
 │   │   ├── evaluation_generic.py
@@ -76,18 +78,22 @@ Biz-Intel-Project/
 │   │   ├── p_4_2_M2_light_gbm_on_tf_idf.py
 │   │   ├── p_4_3_M3_fine_tuning_DistilRoBERTa_GPU.ipynb   # Colab GPU
 │   │   └── p_4_4_models_comparison.py
+│   │
 │   ├── p_5_Topics_And_Polarity/                    #---------------- Phase 5: Topics & Polarity ----------------#
 │   │   ├── p_5_TOPIC_AND_POLARITY_MAIN.py
 │   │   ├── p_5_1_text_segmentation.py
 │   │   ├── p_5_2_sentence_embeddings_GPU.ipynb     # Colab GPU
 │   │   └── p_5_3_topic_discovery_bertopic.py
+│   │
 │   ├── p_6_Evaluation/                             #---------------- Phase 6: Topic Evaluation ----------------#
 │   │   ├── p_6_EVALUATION_MAIN.py
 │   │   └── p_6_Evaluation_Functions.py
+│   │
 │   ├── p_7_XAI_vs_SHAP_with_Topics/                #---------------- Phase 7: Explainability ----------------#
 │   │   ├── p_7_XAI_SHAP_TOPICS_MAIN.py
 │   │   ├── p_7_1_XAI_SHAP_GPU.ipynb                # Colab GPU
 │   │   └── p_7_XAI_SHAP_Functions.py
+│   │
 │   └── p_8_Recommendations_and_Conclusions/        #---------------- Phase 8: Recommendations ----------------#
 │       ├── p_8_RECOMMENDATIONS_AND_CONCLUSIONS_MAIN.py
 │       └── p_8_Rec_and_Conc_Functions.py

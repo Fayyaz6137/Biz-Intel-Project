@@ -18,8 +18,8 @@ This project turns 9.9 million Glassdoor employee reviews into evidence-based ad
 1. **Big data profiling** of the full 3.8 GB CSV with **DuckDB** (out-of-core).
 2. **Document store:** a 150,000-review random sample loaded into **MongoDB** as nested documents.
 3. **Data audit:** null content, duplicates, target leakage and company overlap.
-4. **Sentiment classification** (1–2★ vs 4–5★) with three model families on a company-grouped split: TF-IDF + Logistic Regression, LightGBM, fine-tuned DistilRoBERTa.
-5. **Topics and polarity:** pros/cons fragments → BERTopic → 15 aspects; polarity from the Pros/Cons field.
+4. **Sentiment classification** (1-2★ vs 4-5★) with three model families on a company-grouped split: TF-IDF + Logistic Regression, LightGBM, fine-tuned DistilRoBERTa.
+5. **Topics and polarity:** pros/cons fragments -> BERTopic -> 15 aspects; polarity from the Pros/Cons field.
 6. **Topic evaluation:** coherence, a hand-labelled gold set, agreement with the reviewers' sub-ratings.
 7. **Explainability:** SHAP on DistilRoBERTa, compared with the topics.
 8. **Recommendations:** importance–performance matrix and company profiles.
@@ -32,7 +32,7 @@ This project turns 9.9 million Glassdoor employee reviews into evidence-based ad
 | Other classifiers | Logistic Regression 0.867 · LightGBM 0.856 |
 | Topic assignment vs human labels (300 fragments) | accuracy 49%, macro-F1 0.41 (majority baseline 0.03) |
 | Pros/Cons polarity rule vs human judgement | 85% |
-| SHAP vs topic impact (Spearman) | ρ = **0.91** |
+| SHAP vs topic impact (Spearman) | p = **0.91** |
 | Fix first | Management & Leadership: criticised in 25.9% of reviews, −0.94 stars |
 
 ---

@@ -165,7 +165,7 @@ kaggle datasets download -d davidgauthier/glassdoor-job-reviews-2 -p data/raw --
 | `test_annotated.csv` | `data/gold/` | 300 test fragments labelled by hand (used for the reported scores) |
 | `annotation_guideline.md` | `data/gold/` | labelling rules |
 
-> ⚠️ **Stage 1 deletes `data/processed/` and `results/`** (`config_dirs_main()` → `clean_dirs()`). Keep a copy of `topic_to_aspect_filled.csv` outside `results/` and copy it back before Run 3. `data/gold/` and `data/raw/` are not deleted.
+> ⚠️ **Stage 1 deletes `data/processed/` and `results/`** (`config_dirs_main()` -> `clean_dirs()`). Keep a copy of `topic_to_aspect_filled.csv` outside `results/` and copy it back before Run 3. `data/gold/` and `data/raw/` are not deleted.
 
 ### 3. Run the pipeline
 

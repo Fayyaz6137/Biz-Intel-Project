@@ -124,7 +124,7 @@ Biz-Intel-Project/
 ### 1. Set up the environment
 
 ```bash
-git clone [repository URL]
+git clone https://github.com/Fayyaz6137/Biz-Intel-Project.git
 cd Biz-Intel-Project
 
 python -m venv .venv

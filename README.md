@@ -158,7 +158,7 @@ kaggle datasets download -d davidgauthier/glassdoor-job-reviews-2 -p data/raw --
 
 | File | Put it in | What it is |
 |---|---|---|
-| `topic_to_aspect_filled.csv` | `results/` | BERTopic topic → aspect names (15 aspects) |
+| `topic_to_aspect_filled.csv` | `results/` | BERTopic topic -> aspect names (15 aspects) |
 | `aspect_consolidation_map.csv` | `results/` | how the 72 first-draft names were merged into 15 (documentation only) |
 | `filled_dev_annotator_A.csv`, `filled_dev_annotator_B.csv` | `data/gold/` | 100 dev fragments labelled by two annotators |
 | `dev_adjudicated.csv` | `data/gold/` | agreed labels for the 100 dev fragments (used to tune τ) |
